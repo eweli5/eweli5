@@ -1,6 +1,3 @@
-<!-- Header -->
-<p align="center">
-
 ```text
 $$$$$$\   $$\  $$\  $$\  $$$$$$\  $$\  $$\   $$$$$$$\ 
 $$  __$$\ $$ | $$ | $$ |$$  __$$\ $$ | \__| $$  _____|
@@ -15,27 +12,74 @@ $$   ____|$$ | $$ | $$ |$$   ____|$$ | $$ |  \____$$\
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/@eweli5)
 [![GitHub followers](https://img.shields.io/github/followers/eweli5?style=for-the-badge&color=333&logo=github)](https://github.com/eweli5)
 
-</div>
-
----
-
-
-<div align="center">
-<img width="1920" height="1080" alt="Screenshot_15-Apr_18-46-16_17617" src="https://github.com/user-attachments/assets/35f29301-551c-4822-a40f-79fa1d3ce300" />
-</div>
-
-<div align="center">
-<img width="1903" height="1020" alt="Screenshot_2026-10-16_04-47-17" src="https://github.com/user-attachments/assets/a67f4834-2b63-4a93-a53e-0634e254551e" />
-</div>
-
-
 ---
 
 ## `> whoami`
 
-Just getting started — currently exploring **HTML**, **CSS**, and **Python** while running a homelab that's probably more ambitious than it should be for a beginner. Daily driving **Arch Linux** with **Hyprland** and **Fedora**. I like breaking things, figuring out why they broke, and occasionally making them work better than before.
+Just getting started with **HTML**, **CSS** and **Python**, while running a homelab that's probably more ambitious than it should be for a beginner. I daily drive **Arch Linux** with **Hyprland** and **Fedora**. I like breaking things, figuring out why they broke, and occasionally making them work better than before.
 
 > *"The best way to learn is to build something you actually want to use."*
+
+---
+
+## `> projects`
+
+Most of these run right in the terminal.
+
+| Project | What it does |
+|---|---|
+| [**statusboard**](https://github.com/eweli5/Hyprland/tree/main/.config/statusboard) | Watches my homelab services and shows status, latency, uptime and history |
+| [**Abyssal Depths**](https://github.com/eweli5/Hyprland/tree/main/.config/dungeoncrawler) | Dungeon crawler with random floors, loot, accounts and high scores |
+| [**sortvis**](https://github.com/eweli5/Hyprland/tree/main/.config/sortvis) | Animates 10 sorting algorithms, from quicksort to bogosort |
+| [**rain**](https://github.com/eweli5/dotfiles/tree/main/rain) | Makes it rain in your terminal |
+| [**Linux**](https://github.com/eweli5/Linux) | The Linux commands I keep needing for my homelab |
+
+More small terminal toys and my configs are in [**Hyprland**](https://github.com/eweli5/Hyprland) and [**dotfiles**](https://github.com/eweli5/dotfiles).
+
+---
+
+## `> desktop`
+
+Both screenshots have `statusboard` and `rain` running on the right.
+
+<div align="center">
+<img width="1903" height="1020" alt="Dark tiled desktop on CachyOS with COSMIC: system info, music player, btop, a large clock, the homelab status board and terminal rain" src="https://github.com/user-attachments/assets/a67f4834-2b63-4a93-a53e-0634e254551e" />
+<br>
+<sub>CachyOS + COSMIC · October 2026</sub>
+<br><br>
+<img width="1920" height="1080" alt="Dark tiled desktop on Arch Linux with Hyprland: system info, music player, btop, a large clock, the homelab status board and terminal rain" src="https://github.com/user-attachments/assets/35f29301-551c-4822-a40f-79fa1d3ce300" />
+<br>
+<sub>Arch Linux + Hyprland · April 2026</sub>
+</div>
+
+---
+
+## `> homelab`
+
+A two-tier rack running self-hosted services 24/7. Yes, it's overkill. No, I don't regret it.
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/402089e4-9157-440e-98d1-5a6f8599c48e" width="600" alt="Homelab network diagram: the router connects to the UGREEN switch with four Futro nodes and a workstation, and through a firewall to the HP switch with the ThinkCentre and three NUCs" />
+</div>
+
+### Tier 1 — Edge / Cluster
+
+| Hardware | Specs | Role |
+|---|---|---|
+| 10-Port Patch Panel | — | Network backbone |
+| UGREEN 8-Port Switch | — | Layer 2 switching |
+| Fujitsu Futro S720 ×4 | AMD GX-222GC · 8GB RAM · 8GB SSD | Cluster nodes |
+| Raspberry Pi 4B | 1TB SSD | Nextcloud |
+
+### Tier 2 — Services
+
+| Hardware | Specs | Role |
+|---|---|---|
+| HP PS1810-24G | 24-Port | Core switch |
+| Intel NUC (i3-4010U) | 16GB RAM · 4TB SSD | Jellyfin · Homarr · Apache · AdGuard |
+| Intel NUC (i3-4010U) | 4GB RAM · 500GB SSD | Grafana |
+| Intel NUC (i3-4010U) | 8GB RAM · 120GB SSD | General use |
+| Lenovo ThinkCentre M800 | i5-6400 · 8GB RAM | CraftyController |
 
 ---
 
@@ -63,10 +107,6 @@ Just getting started — currently exploring **HTML**, **CSS**, and **Python** w
 ![Jellyfin](https://img.shields.io/badge/jellyfin-%23000B25.svg?style=for-the-badge&logo=Jellyfin&logoColor=00A4DC)
 ![Nextcloud](https://img.shields.io/badge/nextcloud-%230082C9.svg?style=for-the-badge&logo=nextcloud&logoColor=white)
 
----
-
-## `> currently_learning`
-
 ```python
 skills = {
     "now":  ["HTML", "CSS", "Python basics"],
@@ -77,49 +117,16 @@ skills = {
 
 ---
 
-## `> homelab`
-
-A two-tier rack setup running self-hosted services 24/7. Yes, it's overkill. No, I don't regret it.
-
-### Tier 1 — Edge / Cluster
-| Hardware | Specs | Role |
-|---|---|---|
-| 10-Port Patch Panel | — | Network backbone |
-| UGREEN 8-Port Switch | — | Layer 2 switching |
-| Fujitsu Futro S720 ×4 | AMD GX-222GC · 8GB RAM · 8GB SSD | Cluster nodes |
-| Raspberry Pi 4B | 1TB SSD | Nextcloud |
-
-### Tier 2 — Services
-| Hardware | Specs | Role |
-|---|---|---|
-| HP PS1810-24G | 24-Port | Core switch |
-| Intel NUC (i3-4010U) | 16GB RAM · 4TB SSD | Jellyfin · Homarr · Apache · AdGuard |
-| Intel NUC (i3-4010U) | 4GB RAM · 500GB SSD | Grafana |
-| Intel NUC (i3-4010U) | 8GB RAM · 120GB SSD | General use |
-| Lenovo ThinkCentre M800 | i5-6400 · 8GB RAM | CraftyController |
-
-<div align="center">
-<img src="https://github.com/user-attachments/assets/402089e4-9157-440e-98d1-5a6f8599c48e" width="600" alt="Homelab network diagram" />
-</div>
-
----
 ## `> when_im_not_coding`
 
 Dark Souls I · II · III · Elden Ring · CS:GO · Valorant · Minecraft · Assassin's Creed · Batman: Arkham Knight · Cyberpunk 2077 · Doom · Forza Horizon 5 · Terraria
 
-## `> contact`
-
-<div align="center">
-
-| Platform | Link |
-|---|---|
-| 📺 YouTube | [youtube.com/@eweli5](https://youtube.com/@eweli5) |
-| 🐙 GitHub | [github.com/eweli5](https://github.com/eweli5) |
-
-</div>
-
 ---
 
 <div align="center">
+
+📺 [youtube.com/@eweli5](https://youtube.com/@eweli5) · 🐙 [github.com/eweli5](https://github.com/eweli5)
+
 <sub>Built with curiosity · Powered by too many NUCs · Learning every day</sub>
+
 </div>
